@@ -1,0 +1,36 @@
+# --- Backend Python ---
+backend/venv/
+backend/.venv/
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# Base de données locale (données de test, ne doit pas être versionnée)
+backend/energie_app.db
+*.db
+*.sqlite
+*.sqlite3
+
+# Variables d'environnement / secrets
+.env
+.env.local
+backend/.env
+
+# --- Frontend React ---
+frontend/node_modules/
+node_modules/
+frontend/build/
+build/
+
+# --- Divers ---
+.DS_Store
+Thumbs.db
+*.log
+npm-debug.log*
+
+# Éditeurs
+.vscode/
+.idea/

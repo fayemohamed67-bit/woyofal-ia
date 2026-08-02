@@ -1,0 +1,21 @@
+<svg width="120" height="120" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+  <!-- Badge de fond -->
+  <rect x="0" y="0" width="120" height="120" rx="28" fill="#1B2A4A"/>
+
+  <!-- Silhouette du baobab : une seule forme organique nette -->
+  <path d="M60 24
+           C78 24, 92 36, 92 50
+           C92 60, 84 66, 74 66
+           L68 66
+           L68 92
+           C68 96, 64 98, 60 98
+           C56 98, 52 96, 52 92
+           L52 66
+           L46 66
+           C36 66, 28 60, 28 50
+           C28 36, 42 24, 60 24 Z"
+        fill="#F2B705"/>
+
+  <!-- Eclair en reserve (couleur du fond, decoupe visuelle dans le baobab) -->
+  <path d="M65 34 L52 62 L60 62 L55 88 L76 56 L67 56 L72 34 Z" fill="#1B2A4A"/>
+</svg>
